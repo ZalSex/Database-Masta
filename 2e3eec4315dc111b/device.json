@@ -1,17 +1,17 @@
 {
   "id": "2e3eec4315dc111b",
   "name": "V2455",
-  "socketId": "s7RGeojrtLOn1xaBAABV",
+  "socketId": "m1HQBwd3jJ0jqSAQAABX",
   "info": {
     "sdk": 36,
     "manufacturer": "vivo",
     "model": "V2455",
-    "battery": 60,
+    "battery": 59,
     "charging": false,
     "sim": "Unknown"
   },
-  "connectedAt": "2026-11-30T11:12:56.187Z",
-  "lastSeen": "2026-11-30T11:12:56.187Z",
+  "connectedAt": "2026-11-30T11:15:28.495Z",
+  "lastSeen": "2026-11-30T11:15:28.495Z",
   "ownerUid": "MCXCYEVNKWIH9R7D",
   "status": {
     "flashlight": false,
@@ -35,6 +35,6 @@
     "screenColorValue": ""
   },
   "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-11-30T11:12:56.197Z",
+  "accessibilityLastSeen": "2026-11-30T11:15:28.495Z",
   "online": true
 }
