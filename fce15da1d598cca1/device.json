@@ -1,6 +1,7 @@
 {
   "id": "fce15da1d598cca1",
   "name": "OPPO A3x",
+  "socketId": "uoEjABb0jXJ6lmV-AACO",
   "info": {
     "sdk": 34,
     "manufacturer": "OPPO",
@@ -9,8 +10,9 @@
     "charging": true,
     "sim": "XL"
   },
-  "lastSeen": "2026-12-01T13:58:41.092Z",
-  "connectedAt": "2026-12-01T13:56:49.729Z",
+  "connectedAt": "2026-12-01T13:58:53.156Z",
+  "lastSeen": "2026-12-01T13:58:53.156Z",
+  "ownerUid": null,
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": null,
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-01T13:58:53.156Z",
+  "online": true
 }
