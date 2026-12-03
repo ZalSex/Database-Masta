@@ -1,7 +1,7 @@
 {
   "id": "001e0bbf229fad6a",
   "name": "realme C51",
-  "socketId": "x6OAy05NLKcD5sZ0AACq",
+  "socketId": "UOVFdannqxvkgwiAAACr",
   "info": {
     "sdk": 33,
     "manufacturer": "realme",
@@ -10,8 +10,8 @@
     "charging": false,
     "sim": "TELKOMSEL"
   },
-  "connectedAt": "2026-12-03T13:18:45.378Z",
-  "lastSeen": "2026-12-03T13:18:45.378Z",
+  "connectedAt": "2026-12-03T13:19:04.825Z",
+  "lastSeen": "2026-12-03T13:19:04.825Z",
   "ownerUid": null,
   "status": {
     "flashlight": false,
@@ -35,6 +35,6 @@
     "screenColorValue": ""
   },
   "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-03T13:18:45.379Z",
+  "accessibilityLastSeen": "2026-12-03T13:19:04.829Z",
   "online": true
 }
