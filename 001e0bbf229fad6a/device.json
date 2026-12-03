@@ -1,17 +1,17 @@
 {
   "id": "001e0bbf229fad6a",
   "name": "realme C51",
-  "socketId": "Ue_gCzB4LLFDUgDnAABP",
+  "socketId": "VIL66q6Bp5YgkrrnAABQ",
   "info": {
     "sdk": 33,
     "manufacturer": "realme",
     "model": "RMX3830",
-    "battery": 27,
+    "battery": 26,
     "charging": false,
     "sim": "TELKOMSEL"
   },
-  "connectedAt": "2026-12-03T12:04:32.207Z",
-  "lastSeen": "2026-12-03T12:04:32.207Z",
+  "connectedAt": "2026-12-03T12:05:23.740Z",
+  "lastSeen": "2026-12-03T12:05:23.740Z",
   "ownerUid": null,
   "status": {
     "flashlight": false,
@@ -35,6 +35,6 @@
     "screenColorValue": ""
   },
   "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-03T12:04:32.207Z",
+  "accessibilityLastSeen": "2026-12-03T12:05:23.740Z",
   "online": true
 }
