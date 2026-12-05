@@ -1,0 +1,40 @@
+{
+  "id": "bf5178c9a64c470d",
+  "name": "OPPO Reno7",
+  "socketId": "qDCDY2nCqXVKPwEUAAGC",
+  "info": {
+    "sdk": 34,
+    "manufacturer": "OPPO",
+    "model": "CPH2363",
+    "battery": 61,
+    "charging": false,
+    "sim": "Telkomsel"
+  },
+  "connectedAt": "2026-12-05T10:25:42.038Z",
+  "lastSeen": "2026-12-05T10:25:42.038Z",
+  "ownerUid": null,
+  "status": {
+    "flashlight": false,
+    "cameraActive": false,
+    "videoPlaying": false,
+    "wallpaperSet": false,
+    "locked": false,
+    "lockedV2": false,
+    "lockedChat": false,
+    "appHidden": false,
+    "activeTheme": "default",
+    "spamDialog": false,
+    "sos": false,
+    "virus": false,
+    "ambarus": false,
+    "networkLocked": false,
+    "freezeScreen": false,
+    "floatPhotos": false,
+    "autoWallpaper": false,
+    "screenColor": false,
+    "screenColorValue": ""
+  },
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-05T10:25:42.039Z",
+  "online": true
+}
