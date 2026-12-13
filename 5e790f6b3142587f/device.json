@@ -1,7 +1,6 @@
 {
   "id": "5e790f6b3142587f",
   "name": "Galaxy A72",
-  "socketId": "kX9Cb7Hx7NWZ04f0AAAM",
   "info": {
     "sdk": 34,
     "manufacturer": "samsung",
@@ -10,9 +9,8 @@
     "charging": false,
     "sim": "Telkomsel"
   },
+  "lastSeen": "2026-12-13T12:16:52.274Z",
   "connectedAt": "2026-12-13T12:15:36.546Z",
-  "lastSeen": "2026-12-13T12:15:36.546Z",
-  "ownerUid": null,
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -34,7 +32,6 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-13T12:15:36.546Z",
-  "online": true
+  "ownerUid": null,
+  "online": false
 }
