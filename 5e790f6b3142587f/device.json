@@ -1,18 +1,16 @@
 {
   "id": "5e790f6b3142587f",
   "name": "Galaxy A72",
-  "socketId": "yNg0I_LYBRuhm_aMAAAG",
   "info": {
     "sdk": 34,
     "manufacturer": "samsung",
     "model": "SM-A725F",
-    "battery": 29,
+    "battery": 20,
     "charging": false,
     "sim": "Telkomsel"
   },
+  "lastSeen": "2026-12-13T12:15:25.471Z",
   "connectedAt": "2026-12-13T11:36:27.955Z",
-  "lastSeen": "2026-12-13T11:36:27.955Z",
-  "ownerUid": null,
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,9 +30,11 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "protectionEnabled": true,
+    "protection": true,
+    "screenSharing": true
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-13T11:36:27.956Z",
-  "online": true
+  "ownerUid": null,
+  "online": false
 }
